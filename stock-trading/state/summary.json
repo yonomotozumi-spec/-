@@ -1,81 +1,81 @@
 {
-  "date": "2026-11-27",
-  "equity": 490092.0,
+  "date": "2026-11-30",
+  "equity": 494210.0,
   "cash": 24907.0,
-  "gross_exposure_pct": 94.9,
-  "total_return_pct": -1.98,
+  "gross_exposure_pct": 95.0,
+  "total_return_pct": -1.16,
   "holdings": [
     {
       "ticker": "6758.T",
       "quantity": 18,
       "avg_cost": 3858.47,
-      "price": 4413.0,
-      "value": 79434.0,
-      "pnl_pct": 14.37,
-      "weight_pct": 16.2
+      "price": 4462.0,
+      "value": 80316.0,
+      "pnl_pct": 15.64,
+      "weight_pct": 16.3
     },
     {
       "ticker": "9434.T",
       "quantity": 375,
       "avg_cost": 235.52,
-      "price": 234.3,
-      "value": 87863.0,
-      "pnl_pct": -0.52,
-      "weight_pct": 17.9
+      "price": 232.8,
+      "value": 87300.0,
+      "pnl_pct": -1.15,
+      "weight_pct": 17.7
     },
     {
       "ticker": "6098.T",
       "quantity": 3,
       "avg_cost": 17394.85,
-      "price": 16700.0,
-      "value": 50100.0,
-      "pnl_pct": -3.99,
-      "weight_pct": 10.2
+      "price": 17190.0,
+      "value": 51570.0,
+      "pnl_pct": -1.18,
+      "weight_pct": 10.4
     },
     {
       "ticker": "7832.T",
       "quantity": 11,
       "avg_cost": 6672.65,
-      "price": 7309.0,
-      "value": 80399.0,
-      "pnl_pct": 9.54,
-      "weight_pct": 16.4
+      "price": 7325.0,
+      "value": 80575.0,
+      "pnl_pct": 9.78,
+      "weight_pct": 16.3
     },
     {
       "ticker": "8725.T",
       "quantity": 11,
       "avg_cost": 4940.85,
-      "price": 5388.0,
-      "value": 59268.0,
-      "pnl_pct": 9.05,
+      "price": 5440.0,
+      "value": 59840.0,
+      "pnl_pct": 10.1,
       "weight_pct": 12.1
     },
     {
       "ticker": "7267.T",
       "quantity": 38,
       "avg_cost": 1835.03,
-      "price": 1776.0,
-      "value": 67488.0,
-      "pnl_pct": -3.22,
-      "weight_pct": 13.8
+      "price": 1817.0,
+      "value": 69046.0,
+      "pnl_pct": -0.98,
+      "weight_pct": 14.0
     },
     {
       "ticker": "9843.T",
       "quantity": 11,
       "avg_cost": 3267.17,
-      "price": 3694.0,
-      "value": 40634.0,
-      "pnl_pct": 13.06,
-      "weight_pct": 8.3
+      "price": 3696.0,
+      "value": 40656.0,
+      "pnl_pct": 13.13,
+      "weight_pct": 8.2
     }
   ],
   "risk": {
-    "annual_return": 0.2504,
-    "annual_volatility": 0.2119,
-    "sharpe": 1.177,
-    "sortino": 2.0251,
-    "max_drawdown": -0.1527,
-    "var_95": 0.0173,
+    "annual_return": 0.2489,
+    "annual_volatility": 0.2123,
+    "sharpe": 1.168,
+    "sortino": 2.0026,
+    "max_drawdown": -0.1532,
+    "var_95": 0.0174,
     "cvar_95": 0.0248
   },
   "var_within_limit": true
