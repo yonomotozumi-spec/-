@@ -1,81 +1,81 @@
 {
-  "date": "2026-12-01",
-  "equity": 492045.0,
+  "date": "2026-12-02",
+  "equity": 494615.0,
   "cash": 24907.0,
-  "gross_exposure_pct": 94.9,
-  "total_return_pct": -1.59,
+  "gross_exposure_pct": 95.0,
+  "total_return_pct": -1.08,
   "holdings": [
     {
       "ticker": "6758.T",
       "quantity": 18,
       "avg_cost": 3858.47,
-      "price": 4329.0,
-      "value": 77922.0,
-      "pnl_pct": 12.19,
-      "weight_pct": 15.8
+      "price": 4309.0,
+      "value": 77562.0,
+      "pnl_pct": 11.68,
+      "weight_pct": 15.7
     },
     {
       "ticker": "9434.T",
       "quantity": 375,
       "avg_cost": 235.52,
-      "price": 234.7,
-      "value": 88012.0,
-      "pnl_pct": -0.35,
-      "weight_pct": 17.9
+      "price": 234.6,
+      "value": 87975.0,
+      "pnl_pct": -0.39,
+      "weight_pct": 17.8
     },
     {
       "ticker": "6098.T",
       "quantity": 3,
       "avg_cost": 17394.85,
-      "price": 17235.0,
-      "value": 51705.0,
-      "pnl_pct": -0.92,
-      "weight_pct": 10.5
+      "price": 17860.0,
+      "value": 53580.0,
+      "pnl_pct": 2.67,
+      "weight_pct": 10.8
     },
     {
       "ticker": "7832.T",
       "quantity": 11,
       "avg_cost": 6672.65,
-      "price": 7226.0,
-      "value": 79486.0,
-      "pnl_pct": 8.29,
-      "weight_pct": 16.2
+      "price": 7342.0,
+      "value": 80762.0,
+      "pnl_pct": 10.03,
+      "weight_pct": 16.3
     },
     {
       "ticker": "8725.T",
       "quantity": 11,
       "avg_cost": 4940.85,
-      "price": 5483.0,
-      "value": 60313.0,
-      "pnl_pct": 10.97,
-      "weight_pct": 12.3
+      "price": 5434.0,
+      "value": 59774.0,
+      "pnl_pct": 9.98,
+      "weight_pct": 12.1
     },
     {
       "ticker": "7267.T",
       "quantity": 38,
       "avg_cost": 1835.03,
-      "price": 1832.0,
-      "value": 69616.0,
-      "pnl_pct": -0.17,
-      "weight_pct": 14.1
+      "price": 1820.5,
+      "value": 69179.0,
+      "pnl_pct": -0.79,
+      "weight_pct": 14.0
     },
     {
       "ticker": "9843.T",
       "quantity": 11,
       "avg_cost": 3267.17,
-      "price": 3644.0,
-      "value": 40084.0,
-      "pnl_pct": 11.53,
-      "weight_pct": 8.1
+      "price": 3716.0,
+      "value": 40876.0,
+      "pnl_pct": 13.74,
+      "weight_pct": 8.3
     }
   ],
   "risk": {
-    "annual_return": 0.2457,
-    "annual_volatility": 0.2115,
-    "sharpe": 1.1572,
-    "sortino": 1.9807,
-    "max_drawdown": -0.1523,
-    "var_95": 0.0174,
+    "annual_return": 0.2499,
+    "annual_volatility": 0.2117,
+    "sharpe": 1.1759,
+    "sortino": 2.0127,
+    "max_drawdown": -0.1534,
+    "var_95": 0.0175,
     "cvar_95": 0.0248
   },
   "var_within_limit": true
