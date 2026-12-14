@@ -1,5 +1,5 @@
 {
-  "cash": 24906.519999999982,
+  "cash": 25086.58999999999,
   "positions": {
     "6758.T": {
       "ticker": "6758.T",
@@ -12,12 +12,6 @@
       "quantity": 375,
       "avg_cost": 235.52,
       "peak_price": 251.60000610351562
-    },
-    "6098.T": {
-      "ticker": "6098.T",
-      "quantity": 3,
-      "avg_cost": 17394.853333333333,
-      "peak_price": 19200.0
     },
     "7832.T": {
       "ticker": "7832.T",
@@ -42,6 +36,12 @@
       "quantity": 11,
       "avg_cost": 3267.17,
       "peak_price": 3753.0
+    },
+    "4523.T": {
+      "ticker": "4523.T",
+      "quantity": 9,
+      "avg_cost": 5479.03,
+      "peak_price": 5479.03
     }
   },
   "trades": [
@@ -281,6 +281,30 @@
       "price": 3267.17,
       "commission": 17.97,
       "reason": "買いシグナル +0.46 [SMA20/60乖離 +5.4%; 20日リターン +4.3%] | [中立] / 目標配分 11% に対し 11 株",
+      "order_id": "",
+      "settled": true,
+      "prev_avg_cost": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "6098.T",
+      "side": "SELL",
+      "quantity": 3,
+      "price": 16513.59,
+      "commission": 24.77,
+      "reason": "売りシグナル -0.46 [SMA20/60乖離 -1.7%; 20日リターン -5.8%] | [中立]",
+      "order_id": "",
+      "settled": true,
+      "prev_avg_cost": 17394.853333333333
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "4523.T",
+      "side": "BUY",
+      "quantity": 9,
+      "price": 5479.03,
+      "commission": 24.66,
+      "reason": "買いシグナル +0.50 [SMA20/60乖離 +7.5%; 20日リターン +5.4%] | [中立] / 目標配分 14% に対し 9 株",
       "order_id": "",
       "settled": true,
       "prev_avg_cost": 0.0
