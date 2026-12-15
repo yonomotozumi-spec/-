@@ -1,79 +1,79 @@
 {
-  "date": "2026-12-14",
-  "equity": 484291.0,
+  "date": "2026-12-15",
+  "equity": 481295.0,
   "cash": 25087.0,
   "gross_exposure_pct": 94.8,
-  "total_return_pct": -3.14,
+  "total_return_pct": -3.74,
   "holdings": [
     {
       "ticker": "6758.T",
       "quantity": 18,
       "avg_cost": 3858.47,
-      "price": 4178.0,
-      "value": 75204.0,
-      "pnl_pct": 8.28,
+      "price": 4151.0,
+      "value": 74718.0,
+      "pnl_pct": 7.58,
       "weight_pct": 15.5
     },
     {
       "ticker": "9434.T",
       "quantity": 375,
       "avg_cost": 235.52,
-      "price": 244.6,
-      "value": 91725.0,
-      "pnl_pct": 3.86,
-      "weight_pct": 18.9
+      "price": 245.4,
+      "value": 92025.0,
+      "pnl_pct": 4.19,
+      "weight_pct": 19.1
     },
     {
       "ticker": "7832.T",
       "quantity": 11,
       "avg_cost": 6672.65,
-      "price": 7197.0,
-      "value": 79167.0,
-      "pnl_pct": 7.86,
-      "weight_pct": 16.3
+      "price": 7200.0,
+      "value": 79200.0,
+      "pnl_pct": 7.9,
+      "weight_pct": 16.5
     },
     {
       "ticker": "8725.T",
       "quantity": 11,
       "avg_cost": 4940.85,
-      "price": 5051.0,
-      "value": 55561.0,
-      "pnl_pct": 2.23,
-      "weight_pct": 11.5
+      "price": 4962.0,
+      "value": 54582.0,
+      "pnl_pct": 0.43,
+      "weight_pct": 11.3
     },
     {
       "ticker": "7267.T",
       "quantity": 38,
       "avg_cost": 1835.03,
-      "price": 1854.5,
-      "value": 70471.0,
-      "pnl_pct": 1.06,
-      "weight_pct": 14.6
+      "price": 1859.5,
+      "value": 70661.0,
+      "pnl_pct": 1.33,
+      "weight_pct": 14.7
     },
     {
       "ticker": "9843.T",
       "quantity": 11,
       "avg_cost": 3267.17,
-      "price": 3443.0,
-      "value": 37873.0,
-      "pnl_pct": 5.38,
-      "weight_pct": 7.8
+      "price": 3343.0,
+      "value": 36773.0,
+      "pnl_pct": 2.32,
+      "weight_pct": 7.6
     },
     {
       "ticker": "4523.T",
       "quantity": 9,
       "avg_cost": 5479.03,
-      "price": 5467.0,
-      "value": 49203.0,
-      "pnl_pct": -0.22,
-      "weight_pct": 10.2
+      "price": 5361.0,
+      "value": 48249.0,
+      "pnl_pct": -2.15,
+      "weight_pct": 10.0
     }
   ],
   "risk": {
-    "annual_return": 0.2101,
-    "annual_volatility": 0.2007,
-    "sharpe": 1.042,
-    "sortino": 1.7515,
+    "annual_return": 0.205,
+    "annual_volatility": 0.2004,
+    "sharpe": 1.0179,
+    "sortino": 1.714,
     "max_drawdown": -0.1378,
     "var_95": 0.0156,
     "cvar_95": 0.0239
