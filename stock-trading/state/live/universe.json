@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-11",
+  "tickers": [
+    "5401.T",
+    "9432.T",
+    "9434.T",
+    "8766.T",
+    "3402.T",
+    "8604.T",
+    "5020.T",
+    "4188.T"
+  ],
+  "details": [
+    {
+      "ticker": "5401.T",
+      "sector": "鉄鋼",
+      "score": 1.0166350936238067,
+      "momentum_120d": 0.22328949164630596,
+      "volatility": 0.2435969266281938,
+      "turnover_avg_jpy": 19926028122.548523,
+      "selected": true,
+      "reason": "mom120 +22.3% / vol 24% / 代金 199億円"
+    },
+    {
+      "ticker": "9432.T",
+      "sector": "通信",
+      "score": 1.0074795784270671,
+      "momentum_120d": 0.21482704763480265,
+      "volatility": 0.21323216096370165,
+      "turnover_avg_jpy": 33500067293.52855,
+      "selected": true,
+      "reason": "mom120 +21.5% / vol 21% / 代金 335億円"
+    },
+    {
+      "ticker": "9434.T",
+      "sector": "通信",
+      "score": 0.9028343616111715,
+      "momentum_120d": 0.18554245345463904,
+      "volatility": 0.2055110675268556,
+      "turnover_avg_jpy": 19692169872.141773,
+      "selected": true,
+      "reason": "mom120 +18.6% / vol 21% / 代金 197億円"
+    },
+    {
+      "ticker": "8766.T",
+      "sector": "保険",
+      "score": 0.813816345561186,
+      "momentum_120d": 0.2257172518542243,
+      "volatility": 0.316211940589243,
+      "turnover_avg_jpy": 49844069950.96782,
+      "selected": true,
+      "reason": "mom120 +22.6% / vol 32% / 代金 498億円"
+    },
+    {
+      "ticker": "3402.T",
+      "sector": "化学",
+      "score": 0.6242821345888574,
+      "momentum_120d": 0.17947880720419174,
+      "volatility": 0.34233248734469884,
+      "turnover_avg_jpy": 7019790734.935303,
+      "selected": true,
+      "reason": "mom120 +17.9% / vol 34% / 代金 70億円"
+    },
+    {
+      "ticker": "8604.T",
+      "sector": "金融",
+      "score": -0.1381203004703422,
+      "momentum_120d": -0.04661906776315139,
+      "volatility": 0.3375250966324218,
+      "turnover_avg_jpy": 14789752033.539225,
+      "selected": true,
+      "reason": "mom120 -4.7% / vol 34% / 代金 148億円"
+    },
+    {
+      "ticker": "5020.T",
+      "sector": "エネルギー",
+      "score": -0.15811749909967426,
+      "momentum_120d": -0.0544106398176728,
+      "volatility": 0.34411523156822366,
+      "turnover_avg_jpy": 13427503501.356201,
+      "selected": true,
+      "reason": "mom120 -5.4% / vol 34% / 代金 134億円"
+    },
+    {
+      "ticker": "4188.T",
+      "sector": "化学",
+      "score": -0.23421955390148722,
+      "momentum_120d": -0.09098140220727524,
+      "volatility": 0.3884449470241158,
+      "turnover_avg_jpy": 7436948143.321736,
+      "selected": true,
+      "reason": "mom120 -9.1% / vol 39% / 代金 74億円"
+    }
+  ]
+}
