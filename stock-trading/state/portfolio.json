@@ -1,5 +1,5 @@
 {
-  "cash": 25086.58999999999,
+  "cash": 23952.98999999999,
   "positions": {
     "6758.T": {
       "ticker": "6758.T",
@@ -31,17 +31,17 @@
       "avg_cost": 1835.03,
       "peak_price": 1883.5
     },
-    "9843.T": {
-      "ticker": "9843.T",
-      "quantity": 11,
-      "avg_cost": 3267.17,
-      "peak_price": 3753.0
-    },
     "4523.T": {
       "ticker": "4523.T",
       "quantity": 9,
       "avg_cost": 5479.03,
       "peak_price": 5479.03
+    },
+    "3659.T": {
+      "ticker": "3659.T",
+      "quantity": 11,
+      "avg_cost": 3394.45,
+      "peak_price": 3394.45
     }
   },
   "trades": [
@@ -305,6 +305,30 @@
       "price": 5479.03,
       "commission": 24.66,
       "reason": "買いシグナル +0.50 [SMA20/60乖離 +7.5%; 20日リターン +5.4%] | [中立] / 目標配分 14% に対し 9 株",
+      "order_id": "",
+      "settled": true,
+      "prev_avg_cost": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "9843.T",
+      "side": "SELL",
+      "quantity": 11,
+      "price": 3294.74,
+      "commission": 18.12,
+      "reason": "トレーリング利確: 高値3,753から-12.0% (取得比 +1.1%)",
+      "order_id": "",
+      "settled": true,
+      "prev_avg_cost": 3267.17
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "3659.T",
+      "side": "BUY",
+      "quantity": 11,
+      "price": 3394.45,
+      "commission": 18.67,
+      "reason": "買いシグナル +0.60 [SMA20/60乖離 +11.0%; 20日リターン +9.4%] | [中立] / 目標配分 14% に対し 11 株",
       "order_id": "",
       "settled": true,
       "prev_avg_cost": 0.0
