@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-21",
-  "equity": 1423204.0,
+  "date": "2026-12-22",
+  "equity": 1433504.0,
   "cash": 461934.0,
-  "gross_exposure_pct": 67.5,
-  "total_return_pct": -5.12,
+  "gross_exposure_pct": 67.8,
+  "total_return_pct": -4.43,
   "holdings": [
     {
       "ticker": "9434.T",
       "quantity": 1300,
       "avg_cost": 240.01,
-      "price": 249.2,
-      "value": 323960.0,
-      "pnl_pct": 3.83,
+      "price": 251.4,
+      "value": 326820.0,
+      "pnl_pct": 4.74,
       "weight_pct": 22.8
     },
     {
       "ticker": "8766.T",
       "quantity": 500,
       "avg_cost": 532.95,
-      "price": 571.3,
-      "value": 285650.0,
-      "pnl_pct": 7.2,
-      "weight_pct": 20.1
+      "price": 580.0,
+      "value": 290000.0,
+      "pnl_pct": 8.83,
+      "weight_pct": 20.2
     },
     {
       "ticker": "5401.T",
       "quantity": 300,
       "avg_cost": 696.08,
-      "price": 684.2,
-      "value": 205260.0,
-      "pnl_pct": -1.71,
-      "weight_pct": 14.4
+      "price": 695.0,
+      "value": 208500.0,
+      "pnl_pct": -0.16,
+      "weight_pct": 14.5
     },
     {
       "ticker": "3402.T",
       "quantity": 100,
       "avg_cost": 1326.16,
-      "price": 1464.0,
-      "value": 146400.0,
-      "pnl_pct": 10.39,
-      "weight_pct": 10.3
+      "price": 1462.5,
+      "value": 146250.0,
+      "pnl_pct": 10.28,
+      "weight_pct": 10.2
     }
   ],
   "risk": {
-    "annual_return": 0.1458,
-    "annual_volatility": 0.1407,
-    "sharpe": 1.0292,
-    "sortino": 1.6181,
-    "max_drawdown": -0.1143,
+    "annual_return": 0.1508,
+    "annual_volatility": 0.1412,
+    "sharpe": 1.0611,
+    "sortino": 1.6678,
+    "max_drawdown": -0.1148,
     "var_95": 0.0116,
-    "cvar_95": 0.0173
+    "cvar_95": 0.0174
   },
   "var_within_limit": true
 }
