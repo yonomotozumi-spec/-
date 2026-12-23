@@ -29,7 +29,7 @@
       "ticker": "7267.T",
       "quantity": 38,
       "avg_cost": 1835.03,
-      "peak_price": 1933.5
+      "peak_price": 1935.5
     },
     "4523.T": {
       "ticker": "4523.T",
@@ -41,7 +41,7 @@
       "ticker": "3659.T",
       "quantity": 11,
       "avg_cost": 3394.45,
-      "peak_price": 3406.0
+      "peak_price": 3417.0
     }
   },
   "trades": [
