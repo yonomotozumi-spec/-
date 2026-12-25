@@ -1,11 +1,11 @@
 {
-  "cash": 461933.6499999999,
+  "cash": 242825.6499999999,
   "positions": {
     "9434.T": {
       "ticker": "9434.T",
       "quantity": 1300,
       "avg_cost": 240.0123076923077,
-      "peak_price": 251.8000030517578
+      "peak_price": 252.0
     },
     "8766.T": {
       "ticker": "8766.T",
@@ -17,13 +17,19 @@
       "ticker": "5401.T",
       "quantity": 300,
       "avg_cost": 696.0833333333334,
-      "peak_price": 706.0
+      "peak_price": 712.0999755859375
     },
     "3402.T": {
       "ticker": "3402.T",
       "quantity": 100,
       "avg_cost": 1326.16,
       "peak_price": 1520.0
+    },
+    "9432.T": {
+      "ticker": "9432.T",
+      "quantity": 1200,
+      "avg_cost": 182.59,
+      "peak_price": 182.59
     }
   },
   "trades": [
@@ -302,12 +308,23 @@
       "order_id": "",
       "settled": true,
       "prev_avg_cost": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "9432.T",
+      "side": "BUY",
+      "quantity": 1200,
+      "price": 182.59,
+      "commission": 0.0,
+      "reason": "買いシグナル +0.35 [SMA20/60乖離 +1.7%; 20日リターン +8.2%] | [RSI 75 買われすぎ] / 目標配分 16% に対し 1200 株",
+      "order_id": "",
+      "settled": true,
+      "prev_avg_cost": 0.0
     }
   ],
   "stop_cooldown": {
     "8309.T": "2026-10-23",
     "4005.T": "2026-11-02",
-    "5020.T": "2026-11-05",
-    "9432.T": "2026-11-06"
+    "5020.T": "2026-11-05"
   }
 }
