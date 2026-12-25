@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-21",
+  "tickers": [
+    "7832.T",
+    "3659.T",
+    "4502.T",
+    "9432.T",
+    "4661.T",
+    "9201.T",
+    "9434.T",
+    "9022.T"
+  ],
+  "details": [
+    {
+      "ticker": "7832.T",
+      "sector": "ゲーム",
+      "score": 2.4296512780083623,
+      "momentum_120d": 0.9586944377124402,
+      "volatility": 0.41151843057474075,
+      "turnover_avg_jpy": 18330694108.85742,
+      "selected": true,
+      "reason": "mom120 +95.9% / vol 41% / 代金 183億円"
+    },
+    {
+      "ticker": "3659.T",
+      "sector": "ゲーム",
+      "score": 2.1114339837377756,
+      "momentum_120d": 0.8615739742115855,
+      "volatility": 0.4283381812066999,
+      "turnover_avg_jpy": 7594205942.3046875,
+      "selected": true,
+      "reason": "mom120 +86.2% / vol 43% / 代金 76億円"
+    },
+    {
+      "ticker": "4502.T",
+      "sector": "医薬",
+      "score": 1.540897315830031,
+      "momentum_120d": 0.38129781554388265,
+      "volatility": 0.2646252521639514,
+      "turnover_avg_jpy": 33697618557.265625,
+      "selected": true,
+      "reason": "mom120 +38.1% / vol 26% / 代金 337億円"
+    },
+    {
+      "ticker": "9432.T",
+      "sector": "通信",
+      "score": 1.3394791243646473,
+      "momentum_120d": 0.26432465330599686,
+      "volatility": 0.2132546229380739,
+      "turnover_avg_jpy": 33448380916.122665,
+      "selected": true,
+      "reason": "mom120 +26.4% / vol 21% / 代金 334億円"
+    },
+    {
+      "ticker": "4661.T",
+      "sector": "サービス",
+      "score": 1.3329192066223454,
+      "momentum_120d": 0.46756848862949063,
+      "volatility": 0.3792369249485714,
+      "turnover_avg_jpy": 18808075102.91341,
+      "selected": true,
+      "reason": "mom120 +46.8% / vol 38% / 代金 188億円"
+    },
+    {
+      "ticker": "9201.T",
+      "sector": "空運",
+      "score": 1.3085757040582424,
+      "momentum_120d": 0.3359265977493264,
+      "volatility": 0.2779524663794978,
+      "turnover_avg_jpy": 8519793010.667317,
+      "selected": true,
+      "reason": "mom120 +33.6% / vol 28% / 代金 85億円"
+    },
+    {
+      "ticker": "9434.T",
+      "sector": "通信",
+      "score": 1.3019893992813443,
+      "momentum_120d": 0.2482378648059902,
+      "volatility": 0.2065225075648827,
+      "turnover_avg_jpy": 19493511992.537464,
+      "selected": true,
+      "reason": "mom120 +24.8% / vol 21% / 代金 195億円"
+    },
+    {
+      "ticker": "9022.T",
+      "sector": "陸運",
+      "score": 1.287074993727853,
+      "momentum_120d": 0.3241502753485983,
+      "volatility": 0.27306638338884304,
+      "turnover_avg_jpy": 11365305311.860352,
+      "selected": true,
+      "reason": "mom120 +32.4% / vol 27% / 代金 114億円"
+    }
+  ]
+}
