@@ -1,64 +1,64 @@
 {
-  "date": "2026-12-28",
-  "equity": 1443557.0,
-  "cash": 224517.0,
-  "gross_exposure_pct": 84.4,
-  "total_return_pct": -3.76,
+  "date": "2026-12-29",
+  "equity": 1445861.0,
+  "cash": 151521.0,
+  "gross_exposure_pct": 89.5,
+  "total_return_pct": -3.61,
   "holdings": [
     {
       "ticker": "9434.T",
       "quantity": 1300,
       "avg_cost": 240.01,
-      "price": 253.0,
-      "value": 328900.0,
-      "pnl_pct": 5.41,
-      "weight_pct": 22.8
+      "price": 252.2,
+      "value": 327860.0,
+      "pnl_pct": 5.08,
+      "weight_pct": 22.7
     },
     {
       "ticker": "8766.T",
       "quantity": 500,
       "avg_cost": 532.95,
-      "price": 586.1,
-      "value": 293050.0,
-      "pnl_pct": 9.97,
+      "price": 588.4,
+      "value": 294200.0,
+      "pnl_pct": 10.4,
       "weight_pct": 20.3
     },
     {
       "ticker": "5401.T",
       "quantity": 300,
       "avg_cost": 696.08,
-      "price": 715.3,
-      "value": 214590.0,
-      "pnl_pct": 2.76,
-      "weight_pct": 14.9
+      "price": 725.0,
+      "value": 217500.0,
+      "pnl_pct": 4.15,
+      "weight_pct": 15.0
     },
     {
       "ticker": "3402.T",
       "quantity": 100,
       "avg_cost": 1326.16,
-      "price": 1446.0,
-      "value": 144600.0,
-      "pnl_pct": 9.04,
+      "price": 1447.0,
+      "value": 144700.0,
+      "pnl_pct": 9.11,
       "weight_pct": 10.0
     },
     {
       "ticker": "9432.T",
-      "quantity": 1300,
-      "avg_cost": 182.63,
-      "price": 183.0,
-      "value": 237900.0,
-      "pnl_pct": 0.2,
-      "weight_pct": 16.5
+      "quantity": 1700,
+      "avg_cost": 182.6,
+      "price": 182.4,
+      "value": 310080.0,
+      "pnl_pct": -0.11,
+      "weight_pct": 21.4
     }
   ],
   "risk": {
-    "annual_return": 0.2007,
-    "annual_volatility": 0.156,
-    "sharpe": 1.2804,
-    "sortino": 2.0248,
-    "max_drawdown": -0.1037,
-    "var_95": 0.0124,
-    "cvar_95": 0.0186
+    "annual_return": 0.2115,
+    "annual_volatility": 0.1614,
+    "sharpe": 1.304,
+    "sortino": 2.0634,
+    "max_drawdown": -0.1057,
+    "var_95": 0.0132,
+    "cvar_95": 0.0192
   },
   "var_within_limit": true
 }

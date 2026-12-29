@@ -1,5 +1,5 @@
 {
-  "cash": 224516.6499999999,
+  "cash": 151520.6499999999,
   "positions": {
     "9434.T": {
       "ticker": "9434.T",
@@ -17,7 +17,7 @@
       "ticker": "5401.T",
       "quantity": 300,
       "avg_cost": 696.0833333333334,
-      "peak_price": 715.2999877929688
+      "peak_price": 725.0
     },
     "3402.T": {
       "ticker": "3402.T",
@@ -27,8 +27,8 @@
     },
     "9432.T": {
       "ticker": "9432.T",
-      "quantity": 1300,
-      "avg_cost": 182.62846153846155,
+      "quantity": 1700,
+      "avg_cost": 182.59588235294117,
       "peak_price": 183.0
     }
   },
@@ -332,6 +332,18 @@
       "order_id": "",
       "settled": true,
       "prev_avg_cost": 182.59
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "9432.T",
+      "side": "BUY",
+      "quantity": 400,
+      "price": 182.49,
+      "commission": 0.0,
+      "reason": "買いシグナル +0.60 [SMA20/60乖離 +2.3%; 20日リターン +8.2%] | [中立] / 目標配分 22% に対し 400 株",
+      "order_id": "",
+      "settled": true,
+      "prev_avg_cost": 182.62846153846155
     }
   ],
   "stop_cooldown": {
