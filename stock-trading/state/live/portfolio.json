@@ -5,7 +5,7 @@
       "ticker": "9434.T",
       "quantity": 1300,
       "avg_cost": 240.0123076923077,
-      "peak_price": 253.0
+      "peak_price": 258.1000061035156
     },
     "8766.T": {
       "ticker": "8766.T",
@@ -17,7 +17,7 @@
       "ticker": "5401.T",
       "quantity": 300,
       "avg_cost": 696.0833333333334,
-      "peak_price": 725.0
+      "peak_price": 735.7999877929688
     },
     "3402.T": {
       "ticker": "3402.T",
@@ -29,7 +29,7 @@
       "ticker": "9432.T",
       "quantity": 1700,
       "avg_cost": 182.59588235294117,
-      "peak_price": 183.0
+      "peak_price": 187.5
     }
   },
   "trades": [
